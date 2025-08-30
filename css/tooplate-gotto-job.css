@@ -1010,6 +1010,23 @@ nav[aria-label="breadcrumb"] {
   font-size: 18px;
 }
 
+/* ...existing code... */
+.job-title {
+    font-size: 2rem;      /* Larger font size */
+    font-weight: 700;     /* Bolder font weight */
+    line-height: 1.2;
+}
+
+.job-title-link {
+    color: #222;          /* Ensure strong color contrast */
+    text-decoration: none;
+}
+
+.job-title-link:hover {
+    color: #007bff;       /* Optional: highlight on hover */
+}
+/* ...existing code... */
+
 .job-thumb .badge {
   border: 0;
 }
